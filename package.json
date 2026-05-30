@@ -18,8 +18,10 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
+    "@mastra/auth-workos": "^1.5.0",
     "@mastra/core": "^1.37.1",
     "@mastra/duckdb": "^1.4.0",
+    "@mastra/editor": "^0.10.1",
     "@mastra/evals": "^1.2.3",
     "@mastra/libsql": "^1.11.1",
     "@mastra/loggers": "^1.1.1",
